@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lakehouse-rag-evals"
+version = "0.1.0"
+description = "RAG over a real document corpus, built on a Delta Lake lakehouse, with an evaluation harness"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "pyspark==3.5.3",
+    "delta-spark==3.2.1",
+    "sentence-transformers",
+    "chromadb",
+    "fastapi",
+    "uvicorn",
+    "httpx",
+    "numpy",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

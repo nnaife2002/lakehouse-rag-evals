@@ -1,0 +1,22 @@
+# Pinned dependencies — verified 10 Dec 2026 (Python 3.12).
+#
+# Default embedding path is sentence-transformers (needs torch, pulled
+# in as its dependency). On a CPU-only machine, install the CPU torch
+# wheel first to avoid the ~800 MB CUDA build, e.g.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+#
+# Lightweight alternative with no torch: requirements-onnx.txt runs the
+# same model (all-MiniLM-L6-v2) through onnxruntime instead. That is the
+# path verified locally here; see README "Verification notes".
+
+pyspark==3.5.3
+delta-spark==3.2.1
+sentence-transformers==5.7.0
+chromadb==1.5.9
+fastapi==0.167.0
+uvicorn==0.56.0
+httpx==0.29.0
+numpy==2.5.5
+pydantic==2.14.4
+pytest==9.2.0

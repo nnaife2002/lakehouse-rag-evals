@@ -1,0 +1,26 @@
+# Lightweight alternative to requirements.txt — same project, no torch.
+#
+# Runs the same embedding model (all-MiniLM-L6-v2, Xenova's ONNX export)
+# through onnxruntime instead of sentence-transformers. Use with:
+#   EMBEDDER=onnx python scripts/ingest.py
+#   EMBEDDER=onnx python scripts/evaluate.py
+# This is the path verified locally on 10 Dec 2026 (see README
+# "Verification notes"); CI runs the default sentence-transformers path.
+# Install with: pip install -r requirements-onnx.txt
+
+pyspark==3.5.3
+delta-spark==3.2.1
+chromadb==1.5.9
+fastapi==0.167.0
+uvicorn==0.56.0
+httpx==0.29.0
+numpy==2.5.5
+pydantic==2.14.4
+pytest==9.2.0
+transformers==4.57.6
+onnxruntime==1.32.0
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+safetensors==0.8.0
+regex==2026.12.10
+tqdm==4.70.1
